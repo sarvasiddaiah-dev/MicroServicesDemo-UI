@@ -1,0 +1,279 @@
+/* Reset & Font Setup */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.home-wrapper {
+  font-family: 'Noto Sans', 'Noto Sans Telugu', sans-serif;
+  /* min-height: 100vh; */
+  /* background-color: #06183a; */
+  width: 100%;
+}
+
+/* Top Navbar - Exact Magenta Bar */
+.custom-navbar {
+  background-color: #0867a7;
+  height: 54px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Bootstrap లేకపోయినా పనిచేసేలా Container Layout */
+.custom-navbar > div {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+
+/* Navigation Links List */
+.nav-links-list {
+  display: flex !important;
+  align-items: center !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 36px;
+}
+
+.nav-item-custom {
+  display: flex;
+  align-items: center;
+}
+
+.nav-link-custom {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 14px 2px;
+  display: inline-block;
+  position: relative;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-link-custom:hover {
+  color: #f39237;
+}
+
+/* Active Link ("హోమ్") Orange Text & Underline */
+.nav-link-custom.active {
+  color: #f39237;
+  font-weight: 600;
+}
+
+.nav-link-custom.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 8px;
+  width: 100%;
+  height: 2.5px;
+  background-color: #f39237;
+  border-radius: 2px;
+}
+
+/* Right Side Action Buttons Wrapper */
+.auth-buttons-wrapper {
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px;
+  position: relative;
+}
+
+/* Pill Buttons (Register & Login) - Exact Screenshot Proportions */
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  border: none;
+  border-radius: 50px;
+  padding: 3px 16px 3px 4px;
+  height: 38px;
+  font-family: 'Noto Sans', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pill-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+.pill-icon-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #0867a7;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 9px;
+  font-size: 13px;
+}
+
+/* Register Button */
+.register-btn {
+  background-color: #EFEFEF;
+  color: #0867a7;
+}
+
+/* Login Button */
+.login-btn {
+ 
+  color: #0867a7;
+}
+
+/* Login Dropdown Popover Card */
+.login-popover-card {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 265px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  z-index: 1050;
+  animation: fadeInDown 0.18s ease-out;
+}
+
+/* Top Triangle Arrow pointing directly to Login Button */
+.popover-arrow {
+  position: absolute;
+  top: -7px;
+  right: 42px;
+  width: 14px;
+  height: 14px;
+  background-color: #ffffff;
+  transform: rotate(45deg);
+  border-radius: 2px;
+}
+
+.login-popover-card > div:nth-child(2) {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin-bottom: 14px !important;
+}
+
+.popover-title {
+  color: #0867a7;
+  font-weight: 700;
+  font-size: 16px;
+  margin: 0;
+}
+
+.btn-close-custom {
+  background: transparent;
+  border: none;
+  color: #666666;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 2px 6px;
+  line-height: 1;
+}
+
+.btn-close-custom:hover {
+  color: #0867a7;
+}
+
+/* Citizen & Department Cards Container */
+.login-popover-card > div:nth-child(3) {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+}
+
+.login-role-card {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 11px 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.login-role-card:hover {
+  background-color: #FAEBF2;
+  border-color: #0867a7;
+}
+
+.role-icon {
+  color: #0867a7;
+  font-size: 18px;
+  width: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+}
+
+.role-label {
+  color: #222222;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.pill-btn i {
+  font-size: 1.05rem;
+  transition: transform 0.25s ease;
+}
+
+.pill-btn:hover i {
+  transform: translateX(2px) scale(1.08);
+}
+
+/* Responsive for Mobile / Tablet */
+@media (max-width: 992px) {
+  .custom-navbar {
+    height: auto;
+    padding: 10px 0;
+  }
+  .custom-navbar > div {
+    flex-direction: column !important;
+    gap: 12px;
+    padding: 0 16px;
+  }
+  .nav-links-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+}

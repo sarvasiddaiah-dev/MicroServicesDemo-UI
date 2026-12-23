@@ -1,0 +1,37 @@
+import axios from "axios";
+
+// Base URL ఒక్కసారే రాసి, అన్ని API calls కి వాడుకుంటాం
+const api = axios.create({
+  baseURL: "https://localhost:7000/api",
+  headers: {
+    "Content-Type": "application/json",
+  },
+});
+
+// Request Interceptor - prathi request tho automatic ga token pampadaniki
+api.interceptors.request.use(
+  (config) => {
+    const token = localStorage.getItem("token");
+    if (token && token !== "undefined" && token !== "[object Object]") {
+      config.headers.Authorization = `Bearer ${token}`;
+    }
+    return config;
+  },
+  (error) => Promise.reject(error),
+);
+
+// 3. Response Interceptor (Runs AFTER every API response)
+
+api.interceptors.response.use(
+  (response)=>response.data,// Unwraps response.data directly
+  (error)=>{
+    if(error.response && error.response.status===401)
+    {
+      // Token expired or invalid -> clear storage and redirect to login
+      localStorage.removeItem("token");
+      window.location.href("/login")
+    }
+    return Promise.reject(error);
+  }
+)
+export default api; // చివర్లో export చెయ్యి

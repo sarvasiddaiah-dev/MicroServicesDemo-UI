@@ -1,0 +1,364 @@
+/* =========================================================
+   Ticket Segregation Screen — DBIM Burgundy/Magenta Theme
+   ========================================================= */
+.ts-page-wrapper {
+  background-color: #FDF2F7;
+  min-height: 100%;
+  padding: 4px 6px;
+}
+
+.ts-breadcrumb {
+  font-size: 12.5px;
+  color: #6C757D;
+  margin-bottom: 8px;
+}
+
+.ts-breadcrumb-link {
+  color: #6C1340;
+  font-weight: 600;
+}
+
+.ts-breadcrumb-current {
+  color: #212529;
+  font-weight: 500;
+}
+
+.ts-page-title {
+  color: #6C1340;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+}
+
+.ts-card {
+  background-color: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid #F3D1E2;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(108, 19, 64, 0.06);
+}
+
+/* Ticket Count Pill */
+.ts-count-bar {
+  margin-bottom: 16px;
+}
+
+.ts-count-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid #DB70A6;
+  background-color: #FDF8FA;
+  color: #6C1340;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ts-count-pill i {
+  color: #A32966;
+}
+
+/* Alert Banners */
+.ts-alert {
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.ts-alert.success {
+  background-color: #DCFCE7;
+  color: #166534;
+  border: 1px solid #86EFAC;
+}
+
+.ts-alert.error {
+  background-color: #FAEBF2;
+  color: #6C1340;
+  border: 1px solid #DB70A6;
+}
+
+.ts-empty-text {
+  color: #6C757D;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+/* Table Styles */
+.ts-table-responsive {
+  overflow-x: auto;
+}
+
+.ts-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.ts-table thead tr {
+  background-color: #6C1340;
+  color: #FFFFFF;
+}
+
+.ts-table th {
+  text-align: left;
+  padding: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.ts-table th.ts-center,
+.ts-table td.ts-center {
+  text-align: center;
+}
+
+.ts-table tbody tr {
+  border-bottom: 1px solid #F1E4EB;
+}
+
+.ts-table tbody tr.ts-row-no-border {
+  border-bottom: none;
+}
+
+.ts-table td {
+  padding: 13px 12px;
+  vertical-align: middle;
+}
+
+.ts-sno-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: #FAEBF2;
+  color: #6C1340;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.ts-ticket-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid #EBADCC;
+  background-color: #FDF8FA;
+  color: #212529;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ts-nowrap {
+  white-space: nowrap;
+  color: #344054;
+}
+
+.ts-app-no {
+  font-weight: 500;
+}
+
+.ts-primary-text {
+  font-weight: 700;
+  color: #212529;
+}
+
+.ts-sub-text {
+  font-size: 11.5px;
+  color: #6C757D;
+}
+
+.ts-phone-text {
+  font-size: 11.5px;
+  color: #A32966;
+  margin-top: 2px;
+}
+
+.ts-phone-text i {
+  font-size: 10px;
+  margin-right: 4px;
+}
+
+.ts-desc-cell {
+  max-width: 250px;
+  line-height: 1.45;
+}
+
+/* View Doc Button */
+.ts-view-doc-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #DB70A6;
+  background-color: #FFFFFF;
+  color: #6C1340;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.ts-view-doc-btn:hover {
+  background-color: #FAEBF2;
+}
+
+.ts-view-doc-btn i {
+  color: #A32966;
+}
+
+/* Categories Dropdown Button */
+.ts-categories-btn {
+  background-color: #6C1340;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.ts-categories-btn:hover {
+  background-color: #A32966;
+}
+
+/* Expandable Drawer */
+.ts-drawer-cell {
+  padding: 8px 12px 18px 12px !important;
+}
+
+.ts-drawer-box {
+  border: 1.5px solid #A32966;
+  border-radius: 12px;
+  padding: 18px 20px;
+  background-color: #FFFBFD;
+}
+
+.ts-pill-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.ts-cat-pill {
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background-color: #FFFFFF;
+  color: #6C1340;
+  border: 1px solid #6C1340;
+  transition: all 0.18s ease;
+}
+
+.ts-cat-pill.active {
+  background-color: #6C1340;
+  color: #FFFFFF;
+}
+
+/* Remarks Section */
+.ts-remarks-group {
+  margin-bottom: 12px;
+}
+
+.ts-remarks-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 6px;
+}
+
+.ts-req {
+  color: #D92D20;
+}
+
+.ts-remarks-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #D0D5DD;
+  font-size: 13.5px;
+  box-sizing: border-box;
+  outline: none;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.ts-remarks-textarea:focus {
+  border-color: #A32966;
+}
+
+.ts-char-counter {
+  text-align: right;
+  font-size: 11.5px;
+  color: #6C757D;
+  margin-top: 3px;
+}
+
+/* Drawer Action Buttons */
+.ts-drawer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.ts-btn-forward {
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #6C1340;
+  background-color: #FFFFFF;
+  color: #6C1340;
+  opacity: 0.45;
+  cursor: not-allowed;
+  transition: all 0.18s ease;
+}
+
+.ts-btn-forward.enabled {
+  background-color: #6C1340;
+  color: #FFFFFF;
+  opacity: 1;
+  cursor: pointer;
+}
+
+.ts-btn-approve {
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  background-color: #EBADCC;
+  color: #FFFFFF;
+  cursor: not-allowed;
+  transition: all 0.18s ease;
+}
+
+.ts-btn-approve.enabled {
+  background-color: #6C1340;
+  cursor: pointer;
+}

@@ -1,0 +1,202 @@
+/* =========================================================
+   DBIM Palette & Standalone Layout (No Bootstrap Required)
+   ========================================================= */
+:root {
+  --dbim-primary: #6C1340;
+  --dbim-secondary: #A32966;
+  --dbim-accent: #DB70A6;
+  --dbim-border: #EBADCC;
+  --dbim-tint: #FAEBF2;
+  --dbim-dark-edge: #3D0A24;
+  --dbim-bg: #F4F5F7;
+  --dbim-text: #212529;
+  --dbim-muted: #6C757D;
+}
+
+.tms-layout-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  min-height: calc(100vh - 60px);
+  background-color: var(--dbim-bg);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.tms-main-content {
+  flex: 1;
+  padding: 28px 32px;
+  overflow-x: auto;
+}
+
+/* =========================================================
+   Left Sidebar Styling
+   ========================================================= */
+.tms-sidebar {
+  width: 270px;
+  min-width: 270px;
+  background-color: #ffffff;
+  border-right: 1px solid #e2e5e9;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 2px 0 10px rgba(108, 19, 64, 0.05);
+  box-sizing: border-box;
+}
+
+.tms-sidebar-top {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Logged-in Officer Badge */
+.tms-user-card {
+  background-color: #fdf8fa;
+  border: 1px solid var(--dbim-border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+}
+
+.tms-user-card small {
+  display: block;
+  font-size: 12px;
+  color: var(--dbim-muted);
+  margin-bottom: 3px;
+}
+
+.tms-user-card strong {
+  display: block;
+  color: var(--dbim-primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Collapsible Parent Button: Ticket Management */
+.tms-menu-parent-btn {
+  width: 100%;
+  background-color: var(--dbim-tint);
+  color: var(--dbim-primary);
+  border: none;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.tms-menu-parent-btn:hover {
+  background-color: #f4dce8;
+}
+
+.tms-menu-parent-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tms-menu-parent-icon {
+  color: var(--dbim-secondary);
+  font-size: 15px;
+}
+
+.tms-chevron-icon {
+  font-size: 12px;
+  color: var(--dbim-primary);
+}
+
+/* Submenu Vertical List + Left Connector Line */
+.tms-submenu-list {
+  margin-left: 16px;
+  margin-top: 10px;
+  padding-left: 14px;
+  border-left: 2px solid var(--dbim-accent);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tms-submenu-link {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--dbim-text);
+  transition: all 0.18s ease;
+}
+
+.tms-submenu-link:hover {
+  background-color: var(--dbim-tint);
+  color: var(--dbim-primary);
+}
+
+.tms-submenu-link i {
+  width: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--dbim-secondary);
+}
+
+/* Active Menu Item (Solid Burgundy Pill + White Text) */
+.tms-submenu-link.active {
+  background-color: var(--dbim-primary);
+  color: #ffffff;
+  font-weight: 600;
+  border-left: 4px solid var(--dbim-dark-edge);
+  box-shadow: 0 3px 8px rgba(108, 19, 64, 0.25);
+}
+
+.tms-submenu-link.active i {
+  color: #ffffff;
+}
+
+/* Logout Button */
+.tms-logout-btn {
+  width: 100%;
+  margin-top: 24px;
+  padding: 10px 14px;
+  background-color: #ffffff;
+  color: var(--dbim-primary);
+  border: 1.5px solid var(--dbim-primary);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tms-logout-btn:hover {
+  background-color: var(--dbim-primary);
+  color: #ffffff;
+}
+
+/* =========================================================
+   Main Content Header & Cards
+   ========================================================= */
+.tms-page-title {
+  color: var(--dbim-primary);
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 18px 0;
+}
+
+.tms-card-box {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 22px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}

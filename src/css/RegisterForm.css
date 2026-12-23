@@ -1,0 +1,148 @@
+/* Card Container */
+.rf-card {
+  width: 100%;
+  max-width: 550px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Header */
+.rf-header {
+  background-color: #0867a7;
+  color: #ffffff;
+  font-size: 1.4rem;
+  font-weight: 600;
+  padding: 20px 24px;
+  text-align: center;
+}
+
+/* Form Body */
+.rf-body {
+  padding: 24px;
+}
+
+/* Two-Column Grid for Inputs */
+.rf-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* FormField Component Classes (prefix="rf") */
+.rf-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rf-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Input Boxes */
+.rf-input {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.rf-input:focus {
+  border-color: #0867a7;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Actions Section */
+.rf-actions {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Submit Button */
+.rf-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #0867a7;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.rf-btn:hover:not(:disabled) {
+  background-color: #0867a7;
+}
+
+.rf-btn:disabled {
+  background-color: #93c5fd;
+  cursor: not-allowed;
+}
+
+/* Success & Error Messages */
+.rf-message {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.rf-message.success {
+  background-color: #dcfce7;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+.rf-message.error {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+/* Login Redirect Link */
+.rf-login {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.rf-login span {
+  color: #0867a7;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+.rf-login span:hover {
+  text-decoration: underline;
+}
+
+
+
+
+/* Mobile Responsive (1 Column on small screens) */
+@media (max-width: 600px) {
+  .rf-card {
+    margin: 20px 12px;
+  }
+
+  .rf-grid {
+    grid-template-columns: 1fr;
+  }
+}
