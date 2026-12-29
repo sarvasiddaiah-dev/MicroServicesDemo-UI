@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import useAuth from "../context/useAuth"; // Mee AuthContext exact folder path check chesukondi
-import "../css/departmentlogin.css";
+import "../css/Departmentlogin.css";
 
 function DepartmentLogin() {
   const [userName, setUserName] = useState("");
