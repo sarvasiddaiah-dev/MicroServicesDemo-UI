@@ -2,7 +2,7 @@ import axios from "axios";
 
 // Base URL ఒక్కసారే రాసి, అన్ని API calls కి వాడుకుంటాం
 const api = axios.create({
-  baseURL: "https://localhost:7000/api",
+  baseURL: "https://microserviceportal-api-esf8aud2cffagkd8.westus3-01.azurewebsites.net/api",
   headers: {
     "Content-Type": "application/json",
   },
