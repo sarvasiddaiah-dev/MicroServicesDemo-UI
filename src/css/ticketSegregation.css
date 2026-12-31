@@ -14,7 +14,7 @@
 }
 
 .ts-breadcrumb-link {
-  color: #6C1340;
+  color: #0867a7;
   font-weight: 600;
 }
 
@@ -24,7 +24,7 @@
 }
 
 .ts-page-title {
-  color: #6C1340;
+  color: #0867a7;
   font-size: 22px;
   font-weight: 700;
   margin: 0 0 16px 0;
@@ -51,13 +51,13 @@
   border-radius: 20px;
   border: 1px solid #DB70A6;
   background-color: #FDF8FA;
-  color: #6C1340;
+  color: #0867a7;
   font-size: 13px;
   font-weight: 600;
 }
 
 .ts-count-pill i {
-  color: #A32966;
+  color: #0867a7;
 }
 
 /* Alert Banners */
@@ -77,7 +77,7 @@
 
 .ts-alert.error {
   background-color: #FAEBF2;
-  color: #6C1340;
+  color: #0867a7;
   border: 1px solid #DB70A6;
 }
 
@@ -99,7 +99,7 @@
 }
 
 .ts-table thead tr {
-  background-color: #6C1340;
+  background-color: #0867a7;
   color: #FFFFFF;
 }
 
@@ -138,7 +138,7 @@
   height: 26px;
   border-radius: 50%;
   background-color: #FAEBF2;
-  color: #6C1340;
+  color: #0867a7;
   font-weight: 700;
   font-size: 12px;
 }
@@ -175,7 +175,7 @@
 
 .ts-phone-text {
   font-size: 11.5px;
-  color: #A32966;
+  color: #0867a7;
   margin-top: 2px;
 }
 
@@ -198,7 +198,7 @@
   border-radius: 8px;
   border: 1px solid #DB70A6;
   background-color: #FFFFFF;
-  color: #6C1340;
+  color: #0867a7;
   font-weight: 600;
   font-size: 12px;
   cursor: pointer;
@@ -211,12 +211,12 @@
 }
 
 .ts-view-doc-btn i {
-  color: #A32966;
+  color: #0867a7;
 }
 
 /* Categories Dropdown Button */
 .ts-categories-btn {
-  background-color: #6C1340;
+  background-color: #0867a7;
   color: #FFFFFF;
   border: none;
   border-radius: 8px;
@@ -232,7 +232,7 @@
 }
 
 .ts-categories-btn:hover {
-  background-color: #A32966;
+  background-color: #0867a7;
 }
 
 /* Expandable Drawer */
@@ -241,7 +241,7 @@
 }
 
 .ts-drawer-box {
-  border: 1.5px solid #A32966;
+  border: 1.5px solid #0867a7;
   border-radius: 12px;
   padding: 18px 20px;
   background-color: #FFFBFD;
@@ -263,13 +263,13 @@
   align-items: center;
   gap: 7px;
   background-color: #FFFFFF;
-  color: #6C1340;
-  border: 1px solid #6C1340;
+  color: #0867a7;
+  border: 1px solid #0867a7;
   transition: all 0.18s ease;
 }
 
 .ts-cat-pill.active {
-  background-color: #6C1340;
+  background-color: #0867a7;
   color: #FFFFFF;
 }
 
@@ -287,7 +287,7 @@
 }
 
 .ts-req {
-  color: #D92D20;
+  color: #0867a7;
 }
 
 .ts-remarks-textarea {
@@ -303,7 +303,7 @@
 }
 
 .ts-remarks-textarea:focus {
-  border-color: #A32966;
+  border-color: #0867a7;
 }
 
 .ts-char-counter {
@@ -328,16 +328,16 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  border: 1px solid #6C1340;
+  border: 1px solid #0867a7;
   background-color: #FFFFFF;
-  color: #6C1340;
+  color: #0867a7;
   opacity: 0.45;
   cursor: not-allowed;
   transition: all 0.18s ease;
 }
 
 .ts-btn-forward.enabled {
-  background-color: #6C1340;
+  background-color: #0867a7;
   color: #FFFFFF;
   opacity: 1;
   cursor: pointer;
@@ -359,6 +359,6 @@
 }
 
 .ts-btn-approve.enabled {
-  background-color: #6C1340;
+  background-color: #0867a7;
   cursor: pointer;
 }

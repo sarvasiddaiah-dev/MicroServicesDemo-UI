@@ -12,7 +12,7 @@
   --tms-text-main: #0f172a;
   --tms-text-muted: #64748b;
   --tms-border-thick: #cbd5e1;
-  --tms-danger: #dc2626;
+  --tms-danger: #0867a7;
   --tms-danger-bg: #fef2f2;
   --tms-success: #059669;
   --tms-success-bg: #ecfdf5;
@@ -316,7 +316,7 @@
 
 .tms-pdf-icon {
   font-size: 28px;
-  color: #dc2626;
+  color: #0867a7;
 }
 
 .tms-file-name {
@@ -338,7 +338,7 @@
   border-radius: 50%;
   border: none;
   background: #fee2e2;
-  color: #dc2626;
+  color: #0867a7;
   cursor: pointer;
   display: flex;
   align-items: center;

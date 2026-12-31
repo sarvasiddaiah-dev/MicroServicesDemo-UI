@@ -14,7 +14,7 @@
 }
 
 .sp-breadcrumb span {
-  color: #6C1340;
+  color: #0867a7;
   font-weight: 600;
 }
 
@@ -28,7 +28,7 @@
 }
 
 .sp-page-title {
-  color: #6C1340;
+  color: #0867a7;
   font-size: 22px;
   font-weight: 700;
   margin: 0;
@@ -47,7 +47,7 @@
 }
 
 .sp-search-input:focus {
-  border-color: #6C1340;
+  border-color: #0867a7;
   box-shadow: 0 0 0 3px rgba(163, 41, 102, 0.12);
 }
 
@@ -62,7 +62,7 @@
 }
 
 .sp-section-header {
-  background-color: #6C1340;
+  background-color: #0867a7;
   color: #FFFFFF;
   padding: 13px 20px;
   display: flex;
@@ -99,7 +99,7 @@
 
 .sp-table thead tr {
   background-color: #FAEBF2;
-  color: #6C1340;
+  color: #0867a7;
   border-bottom: 1.5px solid #EBADCC;
 }
 
@@ -123,7 +123,7 @@
   border-radius: 8px;
   border: 1px solid #EBADCC;
   background-color: #FDF8FA;
-  color: #6C1340;
+  color: #0867a7;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -134,7 +134,7 @@
   padding: 1px 6px;
   border-radius: 6px;
   background-color: #FAEBF2;
-  color: #6C1340;
+  color: #0867a7;
   font-size: 10.5px;
   font-weight: 700;
 }
@@ -159,7 +159,7 @@
 
 .sp-status-pill.ready {
   background-color: #FCE7F3;
-  color: #9D174D;
+  color: #0867a7;
 }
 
 .sp-status-pill.waiting {
@@ -175,7 +175,7 @@
   border-radius: 8px;
   border: 1px solid #DB70A6;
   background-color: #FFFFFF;
-  color: #6C1340;
+  color: #0867a7;
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
@@ -193,7 +193,7 @@
   padding: 7px 14px;
   border-radius: 8px;
   border: none;
-  background-color: #6C1340;
+  background-color: #0867a7;
   color: #FFFFFF;
   font-size: 12.5px;
   font-weight: 600;
@@ -202,7 +202,7 @@
 }
 
 .sp-resolve-btn:hover:not(:disabled) {
-  background-color: #A32966;
+  background-color: #0867a7;
 }
 
 .sp-resolve-btn:disabled {
@@ -233,7 +233,7 @@
 }
 
 .sp-modal-head {
-  background-color: #6C1340;
+  background-color: #0867a7;
   color: #FFFFFF;
   padding: 14px 20px;
   display: flex;
@@ -274,7 +274,7 @@
 }
 
 .sp-textarea:focus {
-  border-color: #A32966;
+  border-color: #0867a7;
 }
 
 .sp-modal-actions {
@@ -287,9 +287,9 @@
 .sp-btn-cancel {
   padding: 8px 16px;
   border-radius: 8px;
-  border: 1px solid #A32966;
+  border: 1px solid #0867a7;
   background-color: #FAEBF2;
-  color: #6C1340;
+  color: #0867a7;
   font-weight: 600;
   cursor: pointer;
 }
@@ -298,14 +298,14 @@
   padding: 8px 20px;
   border-radius: 8px;
   border: none;
-  background-color: #6C1340;
+  background-color: #0867a7;
   color: #FFFFFF;
   font-weight: 600;
   cursor: pointer;
 }
 
 .sp-btn-confirm:hover:not(:disabled) {
-  background-color: #A32966;
+  background-color: #0867a7;
 }
 
 .sp-btn-confirm:disabled {
