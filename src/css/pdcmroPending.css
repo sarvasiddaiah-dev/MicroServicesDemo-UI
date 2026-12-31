@@ -101,9 +101,9 @@
 .pp-view-doc-btn {
   padding: 6px 12px;
   border-radius: 8px;
-  border: 1px solid #DB70A6;
+  border: 1px solid #0867a7;
   background-color: #FDF8FA;
-  color: #6C1340;
+  color: #0867a7;
   font-weight: 600;
   font-size: 12px;
   cursor: pointer;
@@ -115,7 +115,7 @@
 }
 
 .pp-return-btn {
-  background-color: #6C1340;
+  background-color: #0867a7;
   color: #FFFFFF;
   border: none;
   border-radius: 8px;
@@ -154,7 +154,7 @@
 
 .pp-hod-remarks-box {
   background-color: #FDF8FA;
-  border: 1px dashed #DB70A6;
+  border: 1px dashed #0867a7;
   border-radius: 8px;
   padding: 10px 14px;
   margin-bottom: 14px;

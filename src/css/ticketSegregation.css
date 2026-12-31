@@ -78,7 +78,7 @@
 .ts-alert.error {
   background-color: #FAEBF2;
   color: #0867a7;
-  border: 1px solid #DB70A6;
+  border: 1px solid #0867a7;
 }
 
 .ts-empty-text {
@@ -196,7 +196,7 @@
   gap: 6px;
   padding: 6px 12px;
   border-radius: 8px;
-  border: 1px solid #DB70A6;
+  border: 1px solid #0867a7;
   background-color: #FFFFFF;
   color: #0867a7;
   font-weight: 600;
