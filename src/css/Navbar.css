@@ -3,7 +3,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 12px 28px;
-  background-color: #6c1340;
+  background-color: #0867a7;
   color: #ffffff;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
@@ -34,7 +34,7 @@
 
 .nav-btn-register {
   background-color: #ffffff;
-  color: #6c1340;
+  color: #0867a7;
   padding: 7px 14px;
   border-radius: 6px;
   text-decoration: none;
@@ -100,7 +100,7 @@
 }
 
 .logout-item {
-  color: #b91c1c;
+  color: #0867a7;
   font-weight: 600;
 }
 

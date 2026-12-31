@@ -14,12 +14,12 @@
 }
 
 .pp-breadcrumb span {
-  color: #6C1340;
+  color: #0867a7;
   font-weight: 600;
 }
 
 .pp-page-title {
-  color: #6C1340;
+  color: #0867a7;
   font-size: 22px;
   font-weight: 700;
   margin: 0 0 16px 0;
@@ -34,7 +34,7 @@
 }
 
 .pp-top-banner {
-  background: linear-gradient(90deg, #6C1340 0%, #A32966 100%);
+  background: linear-gradient(90deg, #0867a7 0%, #0867a7 100%);
   padding: 14px 20px;
   display: flex;
   justify-content: flex-end;
@@ -71,7 +71,7 @@
 
 .pp-table thead tr {
   background-color: #FAEBF2;
-  color: #6C1340;
+  color: #0867a7;
 }
 
 .pp-table th {
@@ -91,7 +91,7 @@
 .pp-ticket-tag {
   display: inline-block;
   background-color: #F3D1E2;
-  color: #6C1340;
+  color: #0867a7;
   font-weight: 700;
   padding: 5px 10px;
   border-radius: 8px;
@@ -130,12 +130,12 @@
 }
 
 .pp-return-btn:hover {
-  background-color: #A32966;
+  background-color: #0867a7;
 }
 
 /* Forwarded by NIC HoD Expandable Panel */
 .pp-drawer-panel {
-  border: 1.5px solid #A32966;
+  border: 1.5px solid #0867a7;
   border-radius: 12px;
   padding: 18px 20px;
   background-color: #FFFFFF;
@@ -143,7 +143,7 @@
 }
 
 .pp-drawer-title {
-  color: #6C1340;
+  color: #0867a7;
   font-weight: 700;
   font-size: 14.5px;
   margin-bottom: 12px;
@@ -175,7 +175,7 @@
 }
 
 .pp-textarea:focus {
-  border-color: #A32966;
+  border-color: #0867a7;
 }
 
 .pp-submit-row {
@@ -186,7 +186,7 @@
 }
 
 .pp-submit-btn {
-  background-color: #6C1340;
+  background-color: #0867a7;
   color: #FFFFFF;
   border: none;
   border-radius: 8px;
@@ -201,7 +201,7 @@
 }
 
 .pp-submit-btn:hover:not(:disabled) {
-  background-color: #A32966;
+  background-color: #0867a7;
 }
 
 .pp-submit-btn:disabled {
