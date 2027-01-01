@@ -10,20 +10,31 @@ export function AuthProvider({ children }) {
   const [loading, setLoading] = useState(true);
 
   // Page load అయినప్పుడు, localStorage లో token ఉందేమో చూడటం
-  useEffect(() => {
+  // Page load అయినప్పుడు, localStorage లో user ఉందేమో చూడటం & session verify చేయడం
+useEffect(() => {
+  const initAuth = async () => {
     try {
-      const saveduser = localStorage.getItem("user");
-      const token = localStorage.getItem("token");
-      if (saveduser && token) {
-        setUser(JSON.parse(saveduser));
+      const savedUser = localStorage.getItem("user");
+      if (savedUser) {
+        setUser(JSON.parse(savedUser));
+
+        // Optional: Backend lo /Auth/me unte cookie valid ga undo ledo verify cheyadam
+        // Cookie delete/expire ayithe 401 vastundi -> Api.js interceptor login page ki redirect chestundi
+        await api.get("/Auth/me");
       }
     } catch (error) {
-      console.error("Failed to parse user from localStorage", error);
-      localStorage.clear();
+      console.error("Session verification or user parse failed", error);
+      localStorage.removeItem("user");
+      localStorage.removeItem("token");
+      localStorage.removeItem("refreshToken");
+      setUser(null);
     } finally {
       setLoading(false);
     }
-  }, []);
+  };
+
+  initAuth();
+}, []);
 
   // REGISTER function
   const register = async (formData) => {

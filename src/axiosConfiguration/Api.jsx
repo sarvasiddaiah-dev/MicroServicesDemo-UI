@@ -24,15 +24,20 @@ api.interceptors.request.use(
 // 3. Response Interceptor (Runs AFTER every API response)
 
 api.interceptors.response.use(
-  (response)=>response.data,// Unwraps response.data directly
-  (error)=>{
-    if(error.response && error.response.status===401)
-    {
-      // Token expired or invalid -> clear storage and redirect to login
+  (response) => response.data, // Unwraps response.data directly
+  (error) => {
+    if (error.response && error.response.status === 401) {
+      // Cookie deleted/expired -> clear local storage and redirect to login
       localStorage.removeItem("token");
-      window.location.href("/login")
+      localStorage.removeItem("refreshToken");
+      localStorage.removeItem("user");
+
+      if (window.location.pathname !== "/department-login") {
+        window.location.href = "/department-login";
+      }
     }
     return Promise.reject(error);
   }
-)
-export default api; // చివర్లో export చెయ్యి
+);
+
+export default api;
