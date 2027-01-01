@@ -17,9 +17,6 @@ useEffect(() => {
       const savedUser = localStorage.getItem("user");
       if (savedUser) {
         setUser(JSON.parse(savedUser));
-
-        // Optional: Backend lo /Auth/me unte cookie valid ga undo ledo verify cheyadam
-        // Cookie delete/expire ayithe 401 vastundi -> Api.js interceptor login page ki redirect chestundi
         await api.get("/Auth/me");
       }
     } catch (error) {
