@@ -56,28 +56,28 @@ export function AuthProvider({ children }) {
   };
 
   const departmentLogin = async (userId, password) => {
-    const data = await api.post("/Auth/department-login", { userId, password });
+  const data = await api.post("/Auth/department-login", { userId, password });
 
-    // If API returns 200 OK with { success: false, message: "..." }
-    if (data?.success === false) {
-      return data;
-    }
-
-    // Support both flat { token, refreshToken, ... } and nested { data: { token, ... } }
-    const authPayload = data?.token ? data : data?.data;
-
-    if (authPayload?.token) {
-      localStorage.setItem("token", authPayload.token);
-      if (authPayload.refreshToken) {
-        localStorage.setItem("refreshToken", authPayload.refreshToken);
-      }
-      localStorage.setItem("user", JSON.stringify(authPayload));
-      setUser(authPayload);
-    }
-
+  // If API returns 200 OK with { success: false, message: "..." }
+  if (data?.success === false) {
     return data;
-  };
+  }
 
+  // Support both flat { userId, roleId, ... } and nested { data: { ... } }
+  const authPayload = data?.data || data;
+
+  // Token HTTP-only cookie lo undi kabatti, userId / roleId check chesi user state save cheyali
+  if (authPayload?.userId || authPayload?.roleId || authPayload?.RoleId) {
+    // Old tokens localStorage lo migilipokunda clean cheyadam
+    localStorage.removeItem("token");
+    localStorage.removeItem("refreshToken");
+
+    localStorage.setItem("user", JSON.stringify(authPayload));
+    setUser(authPayload);
+  }
+
+  return data;
+};
   // CHANGE PASSWORD function
   const changePassword = async (passwordData) => {
     const data = await api.put("/Auth/change-password", passwordData);
