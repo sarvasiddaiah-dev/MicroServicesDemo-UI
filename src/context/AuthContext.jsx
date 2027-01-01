@@ -116,19 +116,16 @@ export function AuthProvider({ children }) {
   // LOGOUT function
 const logout = async () => {
   try {
-    // Backend API call - HttpOnly cookies clear cheyadaniki & DB lo token revoke cheyadaniki
-    await api.post("/Auth/logout");
+    await api.post("/Auth/logout", {});
   } catch (err) {
     console.error("Logout API error:", err);
   } finally {
-    // API fail ayina kuda frontend user state clear cheyali
     localStorage.removeItem("token");
     localStorage.removeItem("refreshToken");
     localStorage.removeItem("user");
     setUser(null);
   }
 };
-
   // ================= TMS CONTROLLER API FUNCTIONS =================
   // 1. Group A: Raise Ticket (FormData with PDF)
   const raiseTicket = async (formData) => {
