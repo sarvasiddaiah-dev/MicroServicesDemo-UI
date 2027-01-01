@@ -34,25 +34,21 @@ function DepartmentLogin() {
         return;
       }
 
-      const authPayload = data?.token ? data : data?.data;
+      // HttpOnly cookie login lo token JSON lo raadu, so direct ga data teesukovali
+      const authPayload = data?.data || data;
       const role = (authPayload?.roleId || authPayload?.RoleId || "")
         .trim()
         .toUpperCase();
 
       if (["JC", "DSLO", "DR"].includes(role)) {
         navigate("/raiser/dashboard");
-      } else if (
-        [
-          "WEBLAND",
-          "BHUNAKSHA",
-        ].includes(role)
-      ) {
+      } else if (["WEBLAND", "BHUNAKSHA"].includes(role)) {
         navigate("/segregator/dashboard");
       } else if (["PDCMRO", "DIG"].includes(role)) {
         navigate("/resolver/dashboard");
       } else {
         setErrorMsg(
-          `Unauthorized role (${authPayload?.roleId || "Unknown"}) for this portal.`,
+          `Unauthorized role (${authPayload?.roleId || authPayload?.RoleId || "Unknown"}) for this portal.`,
         );
       }
     } catch (err) {
